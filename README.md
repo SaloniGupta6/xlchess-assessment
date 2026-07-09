@@ -2,7 +2,7 @@
 
 A modern, responsive recreation and enhancement of the XLChess landing page hero section built as part of the Stage 2 Full-Stack Web Developer technical assessment.
 
-**Live Demo:** [https://YOUR-VERCEL-LINK.vercel.app](https://xlchess-assessment-by-salonigupta.vercel.app)
+**Live Demo:** (https://xlchess-assessment-by-salonigupta.vercel.app)
 
 **GitHub Repository:** https://github.com/SaloniGupta6/xlchess-assessment
 
@@ -277,7 +277,7 @@ The application is deployed using **Vercel**.
 
 Live URL:
 
-[https://YOUR-VERCEL-LINK.vercel.app](https://xlchess-assessment-by-salonigupta.vercel.app)
+(https://xlchess-assessment-by-salonigupta.vercel.app)
 
 ---
 
