@@ -16,28 +16,31 @@ const HeroBoard = () => {
       transition={{
         duration: 0.8,
       }}
-      className="relative flex justify-center"
+      className="relative flex justify-center items-center"
     >
-      {/* Glow */}
+      {/* Large Background Glow */}
+      <div className="absolute w-[750px] h-[750px] rounded-full bg-indigo-600/20 blur-[180px]" />
 
-      <div className="absolute w-[700px] h-[700px] rounded-full bg-indigo-600/20 blur-[180px]" />
+      {/* Secondary Glow */}
+      <div className="absolute w-[420px] h-[420px] rounded-full bg-violet-600/20 blur-[140px]" />
 
-      <div className="absolute w-[350px] h-[350px] rounded-full bg-violet-600/20 blur-[120px]" />
-
-      {/* Card */}
-
+      {/* Chess Board Card */}
       <div
         className="
-        relative
-        rounded-[32px]
-        p-6
-        border border-white/10
-        bg-[#161D43]/90
-        backdrop-blur-xl
-        shadow-[0_0_80px_rgba(99,102,241,.3)]
+          relative
+          rounded-[32px]
+          p-6
+          border
+          border-white/10
+          bg-[#161D43]/90
+          backdrop-blur-xl
+          shadow-[0_0_80px_rgba(99,102,241,.35)]
         "
       >
-        <AnimatedHeroBoard />
+        {/* Responsive Board Size */}
+        <div className="w-[360px] sm:w-[450px] md:w-[520px] lg:w-[620px] xl:w-[660px]">
+          <AnimatedHeroBoard />
+        </div>
       </div>
     </motion.div>
   );

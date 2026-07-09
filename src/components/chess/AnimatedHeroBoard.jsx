@@ -98,8 +98,13 @@ export default function AnimatedHeroBoard() {
   return (
     <div
       className="
+        w-[520px]
+        h-[520px]
+        max-w-[90vw]
+        max-h-[90vw]
         grid
         grid-cols-8
+        grid-rows-8
         rounded-2xl
         overflow-hidden
         shadow-[0_0_50px_rgba(120,80,255,.4)]
