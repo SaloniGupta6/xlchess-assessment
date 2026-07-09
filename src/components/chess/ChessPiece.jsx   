@@ -1,0 +1,36 @@
+import { motion } from "framer-motion";
+import pieces from "./pieces";
+
+export default function ChessPiece({
+  piece,
+  x,
+  y,
+}) {
+  if (!piece) return null;
+
+  return (
+    <motion.img
+      src={pieces[piece]}
+      alt={piece}
+      className="absolute pointer-events-none select-none"
+
+      style={{
+        width: "12.5%",
+        height: "12.5%",
+      }}
+
+      animate={{
+        left: `${x * 12.5}%`,
+        top: `${y * 12.5}%`,
+      }}
+
+      transition={{
+        type: "spring",
+        stiffness: 180,
+        damping: 18,
+      }}
+
+      draggable={false}
+    />
+  );
+}

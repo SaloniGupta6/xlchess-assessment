@@ -1,25 +1,56 @@
+import { motion } from "framer-motion";
+
 const links = [
-    { name: "Play", href: "#play" },
-    { name: "Learn", href: "#learn" },
-    { name: "Puzzles", href: "#puzzles" },
-    { name: "Contact", href: "#contact" },
-  ];
-  
-  const NavLinks = () => {
-    return (
-      <ul className="hidden md:flex items-center gap-8">
-        {links.map((link) => (
-          <li key={link.name}>
-            <a
-              href={link.href}
-              className="text-gray-300 hover:text-white transition-colors duration-300 font-medium"
-            >
-              {link.name}
-            </a>
-          </li>
-        ))}
-      </ul>
-    );
-  };
-  
-  export default NavLinks;
+  {
+    name: "Play",
+    href: "#play",
+  },
+
+  {
+    name: "Puzzles",
+    href: "#puzzles",
+  },
+  {
+    name: "Contact",
+    href: "#contact",
+  },
+];
+
+export default function NavLinks() {
+  return (
+    <div className="hidden lg:flex items-center gap-10">
+
+      {links.map((item) => (
+
+        <motion.a
+          key={item.name}
+          href={item.href}
+          whileHover={{ y: -2 }}
+          className="relative group text-gray-300 font-medium transition"
+        >
+
+          {item.name}
+
+          <span
+            className="
+            absolute
+            left-0
+            -bottom-2
+            h-[2px]
+            w-0
+            bg-gradient-to-r
+            from-indigo-400
+            to-violet-500
+            transition-all
+            duration-300
+            group-hover:w-full
+            "
+          />
+
+        </motion.a>
+
+      ))}
+
+    </div>
+  );
+}
